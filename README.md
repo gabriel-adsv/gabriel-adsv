@@ -99,7 +99,7 @@ Seja bem-vindo(a) ao meu GitHub!
 <img 
       align="left" 
       alt="GitHub Stats" 
-      height="200" 
+      height="600" 
       src="https://github-stats-extended.vercel.app/api/top-langs?username=gabriel-adsv&hide_progress=true&langs_count=10&theme=tokyonight" 
 />
 
