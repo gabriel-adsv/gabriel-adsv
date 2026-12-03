@@ -91,7 +91,7 @@ Seja bem-vindo(a) ao meu GitHub!
   <img 
     align="left" 
     alt="GitHub Stats" 
-    height="150" 
+    height="200" 
     style="padding-right: 10px;" 
     src="https://github-stats-extended.vercel.app/api?username=gabriel-adsv&rank_icon=github&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=tokyonight" 
   />
@@ -99,7 +99,7 @@ Seja bem-vindo(a) ao meu GitHub!
 <img 
       align="left" 
       alt="GitHub Stats" 
-      height="150" 
+      height="200" 
       src="https://github-stats-extended.vercel.app/api/top-langs?username=gabriel-adsv&hide_progress=true&langs_count=10&theme=tokyonight" 
 />
 
